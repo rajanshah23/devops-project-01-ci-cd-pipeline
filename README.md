@@ -8,6 +8,16 @@ This project is the first in a series of DevOps practical labs. It demonstrates 
 
 The goal of this project is to showcase how to automate the testing of an application every time code is pushed to a repository, ensuring broken code is never merged into the `main` branch.
 
+## 📸 Verification & Evidence
+
+### 1. CI pipeline passes on push
+![CI pipeline green](./docs/screenshots/01-image.png)
+
+### 2. Coverage report artifact is persisted
+![Coverage artifact](./docs/screenshots/02-image.png)
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Backend:** Node.js, Express.js
@@ -24,6 +34,12 @@ devops-project-01-ci-cd-pipeline/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml          # GitHub Actions CI configuration
+│
+├── docs/
+│   └── screenshots/
+│       ├── 01-image.png        # CI pipeline green
+│       └── 02-image.png        # Coverage artifact / local test output
+│
 ├── public/
 │   └── index.html          # Frontend UI and API fetch logic
 ├── src/
